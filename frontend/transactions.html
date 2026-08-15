@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Transactions | RestaurantPro</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/transactions.css">
+
+</head>
+
+
+<body>
+
+
+<header class="top-header">
+
+    <div class="brand">
+        <span class="brand-icon">🍽️</span>
+        <span>Restaurant<span class="highlight">Pro</span></span>
+    </div>
+
+
+    <nav class="navigation">
+
+        <a href="/">Dashboard</a>
+
+        <a href="menu.html">
+            Menu
+        </a>
+
+        <a href="cart.html">
+            Cart
+        </a>
+
+        <a href="customers.html">
+            Customers
+        </a>
+
+        <a href="transactions.html"
+           class="active">
+            Transactions
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<main class="transactions-page">
+
+
+    <!-- HERO -->
+
+    <section class="transaction-hero">
+
+        <div>
+
+            <span class="eyebrow">
+                SALES MANAGEMENT
+            </span>
+
+            <h1>
+                Transaction <span>History</span>
+            </h1>
+
+            <p>
+                Track restaurant orders, payments
+                and completed transactions.
+            </p>
+
+        </div>
+
+
+        <button
+            class="refresh-btn"
+            onclick="loadTransactions()"
+        >
+            ↻ Refresh
+        </button>
+
+    </section>
+
+
+
+    <!-- SUMMARY -->
+
+    <section class="transaction-summary">
+
+
+        <div class="summary-card">
+
+            <div class="summary-icon">
+                🧾
+            </div>
+
+            <div>
+
+                <span>
+                    Total Transactions
+                </span>
+
+                <strong id="transactionCount">
+                    0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="summary-card">
+
+            <div class="summary-icon">
+                💰
+            </div>
+
+            <div>
+
+                <span>
+                    Total Revenue
+                </span>
+
+                <strong id="totalRevenue">
+                    ₹0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="summary-card">
+
+            <div class="summary-icon">
+                💳
+            </div>
+
+            <div>
+
+                <span>
+                    Paid Transactions
+                </span>
+
+                <strong id="paidCount">
+                    0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- TRANSACTIONS -->
+
+    <section class="transaction-section">
+
+
+        <div class="section-title">
+
+            <div>
+
+                <span class="eyebrow">
+                    PAYMENT DATABASE
+                </span>
+
+                <h2>
+                    Recent Transactions
+                </h2>
+
+            </div>
+
+
+            <input
+                type="text"
+                id="transactionSearch"
+                placeholder="🔍 Search transaction..."
+                oninput="filterTransactions()"
+            >
+
+        </div>
+
+
+
+        <div class="transaction-table-wrapper">
+
+
+            <table class="transaction-table">
+
+
+                <thead>
+
+                    <tr>
+
+                        <th>#</th>
+
+                        <th>Transaction</th>
+
+                        <th>Order</th>
+
+                        <th>Customer</th>
+
+                        <th>Total</th>
+
+                        <th>Payment</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="transactionTable">
+
+                    <tr>
+
+                        <td
+                            colspan="7"
+                            class="loading"
+                        >
+                            Loading transactions...
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+
+            </table>
+
+
+        </div>
+
+
+    </section>
+
+
+</main>
+
+
+
+<footer>
+
+    <div class="footer-brand">
+        🍽️ Restaurant<span>Pro</span>
+    </div>
+
+    <p>
+        Restaurant Management System
+        • MongoDB Atlas • Node.js
+    </p>
+
+</footer>
+
+
+
+<script src="js/transactions.js"></script>
+
+</body>
+
+</html>

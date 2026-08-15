@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RestaurantPro | Restaurant Management</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <a href="index.html" class="brand">
+        <span class="brand-icon">🍽️</span>
+        <span>Restaurant<span class="orange">Pro</span></span>
+    </a>
+
+    <nav class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="cart.html">
+            Cart
+            <span id="cartBadge" class="cart-badge">0</span>
+        </a>
+        <a href="#customers">Customers</a>
+        <a href="transactions.html">Orders</a>
+    </nav>
+
+    <a href="menu.html" class="nav-order-btn">
+        Order Now
+    </a>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <div class="hero-tag">
+            ✦ WELCOME TO RESTAURANTPRO
+        </div>
+
+        <h1>
+            Good Food.
+            <span>Great Mood.</span>
+        </h1>
+
+        <p>
+            Fresh ingredients, delicious recipes and unforgettable
+            dining experiences — all in one place.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="menu.html" class="primary-btn">
+                Explore Menu →
+            </a>
+
+            <a href="#popular" class="secondary-btn">
+                Popular Dishes
+            </a>
+
+        </div>
+
+        <div class="hero-info">
+
+            <div>
+                <strong>500+</strong>
+                <span>Happy Customers</span>
+            </div>
+
+            <div>
+                <strong>30+</strong>
+                <span>Delicious Dishes</span>
+            </div>
+
+            <div>
+                <strong>4.9★</strong>
+                <span>Customer Rating</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="features">
+
+    <div class="feature-card">
+        <div class="feature-icon">🥬</div>
+        <h3>Fresh Ingredients</h3>
+        <p>Only fresh and quality ingredients are used.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">👨‍🍳</div>
+        <h3>Expert Chefs</h3>
+        <p>Prepared by experienced restaurant chefs.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Fast Service</h3>
+        <p>Quick ordering and efficient service.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">❤️</div>
+        <h3>Made With Love</h3>
+        <p>Every dish is prepared with passion.</p>
+    </div>
+
+</section>
+
+
+<!-- ================= POPULAR ================= -->
+
+<section id="popular" class="section">
+
+    <div class="section-header">
+
+        <div>
+            <span class="section-label">OUR SPECIALS</span>
+
+            <h2>
+                Popular <span>Dishes</span>
+            </h2>
+
+            <p>
+                Customer favourites that keep everyone coming back.
+            </p>
+        </div>
+
+        <a href="menu.html" class="outline-btn">
+            View Full Menu →
+        </a>
+
+    </div>
+
+    <div id="popularContainer" class="food-grid">
+
+        <div class="loading">
+            Loading delicious food...
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about-section">
+
+    <div class="about-image">
+
+        <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85"
+            alt="Restaurant interior"
+        >
+
+    </div>
+
+    <div class="about-content">
+
+        <span class="section-label">
+            ABOUT RESTAURANTPRO
+        </span>
+
+        <h2>
+            More Than Just
+            <span>Food.</span>
+        </h2>
+
+        <p>
+            RestaurantPro brings great food and smart restaurant
+            management together. Browse the menu, add your favourite
+            dishes to your cart and place your order easily.
+        </p>
+
+        <p>
+            Our management dashboard also makes it simple for
+            restaurant staff to manage food, customers and orders.
+        </p>
+
+        <a href="menu.html" class="primary-btn">
+            Start Ordering →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CUSTOMERS ================= -->
+
+<section id="customers" class="customer-section">
+
+    <div class="section-header">
+
+        <div>
+            <span class="section-label">MANAGEMENT</span>
+
+            <h2>
+                Customer <span>Overview</span>
+            </h2>
+        </div>
+
+        <button class="outline-btn" onclick="loadCustomers()">
+            ↻ Refresh
+        </button>
+
+    </div>
+
+    <div class="customer-stats">
+
+        <div class="dashboard-stat">
+            <div class="stat-icon orange-bg">👥</div>
+            <div>
+                <span>Total Customers</span>
+                <strong id="customerCount">0</strong>
+            </div>
+        </div>
+
+        <div class="dashboard-stat">
+            <div class="stat-icon green-bg">🍔</div>
+            <div>
+                <span>Menu Items</span>
+                <strong id="menuCount">0</strong>
+            </div>
+        </div>
+
+        <div class="dashboard-stat">
+            <div class="stat-icon purple-bg">💳</div>
+            <div>
+                <span>Total Orders</span>
+                <strong id="transactionCount">0</strong>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-brand">
+        🍽️ Restaurant<span>Pro</span>
+    </div>
+
+    <p>
+        © 2026 RestaurantPro. Smart Restaurant Management System.
+    </p>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="cart.html">Cart</a>
+        <a href="transactions.html">Orders</a>
+    </div>
+
+</footer>
+
+
+<script src="js/main.js"></script>
+
+</body>
+</html>

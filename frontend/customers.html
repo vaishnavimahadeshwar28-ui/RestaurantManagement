@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customers | RestaurantPro</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/customers.css">
+</head>
+
+<body>
+
+<header class="top-header">
+
+    <div class="brand">
+        <span class="brand-icon">🍽️</span>
+        <span>Restaurant<span class="highlight">Pro</span></span>
+    </div>
+
+    <nav class="navigation">
+        <a href="/">Dashboard</a>
+        <a href="menu.html">Menu</a>
+        <a href="cart.html">Cart</a>
+        <a href="customers.html" class="active">Customers</a>
+        <a href="transactions.html">Transactions</a>
+    </nav>
+
+</header>
+
+
+<main class="customers-page">
+
+    <section class="page-hero">
+
+        <div>
+            <span class="eyebrow">CUSTOMER MANAGEMENT</span>
+
+            <h1>
+                Our <span>Customers</span>
+            </h1>
+
+            <p>
+                View and manage customer information
+                stored in your restaurant database.
+            </p>
+        </div>
+
+        <button class="refresh-btn" onclick="loadCustomers()">
+            ↻ Refresh
+        </button>
+
+    </section>
+
+
+    <section class="customer-summary">
+
+        <div class="summary-card">
+            <div class="summary-icon">👥</div>
+
+            <div>
+                <span>Total Customers</span>
+                <strong id="customerCount">0</strong>
+            </div>
+        </div>
+
+        <div class="summary-card">
+            <div class="summary-icon">📱</div>
+
+            <div>
+                <span>Registered Customers</span>
+                <strong id="registeredCount">0</strong>
+            </div>
+        </div>
+
+        <div class="summary-card">
+            <div class="summary-icon">📍</div>
+
+            <div>
+                <span>Restaurant Location</span>
+                <strong>Mumbai</strong>
+            </div>
+        </div>
+
+    </section>
+
+
+    <section class="customers-section">
+
+        <div class="section-title">
+
+            <div>
+                <span class="eyebrow">CUSTOMER DATABASE</span>
+                <h2>Customer Details</h2>
+            </div>
+
+            <input
+                type="text"
+                id="customerSearch"
+                placeholder="🔍 Search customer..."
+                oninput="filterCustomers()"
+            >
+
+        </div>
+
+
+        <div class="customer-table-wrapper">
+
+            <table class="customer-table">
+
+                <thead>
+
+                    <tr>
+                        <th>#</th>
+                        <th>Customer</th>
+                        <th>Phone</th>
+                        <th>Email</th>
+                        <th>Address</th>
+                        <th>Registered</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="customerTable">
+
+                    <tr>
+                        <td colspan="6" class="loading">
+                            Loading customers...
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <div class="footer-brand">
+        🍽️ Restaurant<span>Pro</span>
+    </div>
+
+    <p>
+        Restaurant Management System • MongoDB Atlas • Node.js
+    </p>
+</footer>
+
+
+<script src="js/customers.js"></script>
+
+</body>
+</html>

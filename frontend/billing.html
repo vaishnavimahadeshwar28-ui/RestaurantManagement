@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Billing - RestaurantPro</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+    <link
+        rel="stylesheet"
+        href="css/billing.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        🍽️ Restaurant<span class="highlight">Pro</span>
+    </div>
+
+    <nav>
+
+        <a href="index.html">Dashboard</a>
+
+        <a href="menu.html">Menu</a>
+
+        <a href="cart.html">Cart</a>
+
+        <a href="transactions.html">
+            Transactions
+        </a>
+
+    </nav>
+
+</header>
+
+
+<main class="billing-page">
+
+    <a
+        href="cart.html"
+        class="back-link">
+        ← Back to Cart
+    </a>
+
+
+    <h1>Billing & Checkout</h1>
+
+
+    <div class="billing-grid">
+
+
+        <!-- CUSTOMER -->
+
+        <div class="billing-card">
+
+            <h2>Customer Details</h2>
+
+            <div class="form-group">
+
+                <label>
+                    Customer Name
+                </label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter customer name">
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Phone Number
+                </label>
+
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="Enter phone number">
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Payment Method
+                </label>
+
+                <select id="paymentMethod">
+
+                    <option value="UPI">
+                        UPI
+                    </option>
+
+                    <option value="Card">
+                        Card
+                    </option>
+
+                    <option value="Cash">
+                        Cash
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <!-- BILL -->
+
+        <div class="billing-card">
+
+            <h2>Order Summary</h2>
+
+            <div id="billingItems"></div>
+
+
+            <div class="bill-row">
+
+                <span>Subtotal</span>
+
+                <strong id="billingSubtotal">
+                    ₹0.00
+                </strong>
+
+            </div>
+
+
+            <div class="bill-row">
+
+                <span>Tax (5%)</span>
+
+                <strong id="billingTax">
+                    ₹0.00
+                </strong>
+
+            </div>
+
+
+            <div class="bill-row">
+
+                <span>Discount</span>
+
+                <strong id="billingDiscount">
+                    ₹0.00
+                </strong>
+
+            </div>
+
+
+            <div class="bill-row bill-total">
+
+                <span>Total</span>
+
+                <strong id="billingTotal">
+                    ₹0.00
+                </strong>
+
+            </div>
+
+
+            <button
+                class="place-order-btn"
+                onclick="placeOrder()">
+
+                Place Order
+
+            </button>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<script src="js/billing.js"></script>
+
+</body>
+
+</html>

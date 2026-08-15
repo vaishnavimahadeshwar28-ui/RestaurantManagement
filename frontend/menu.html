@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menu | RestaurantPro</title>
+
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="brand">
+            <div class="brand-icon">🍽️</div>
+
+            <div>
+                <h2>Restaurant<span>Pro</span></h2>
+                <small>Good Food. Good Mood.</small>
+            </div>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html" class="active">Menu</a>
+            <a href="customers.html">Customers</a>
+            <a href="transactions.html">Transactions</a>
+        </nav>
+
+        <a href="cart.html" class="cart-button">
+            🛒
+            <span>Cart</span>
+            <b id="cartCount">0</b>
+        </a>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="menu-hero">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                OUR MENU
+            </span>
+
+            <h1>
+                Delicious food,
+                <span>made for you.</span>
+            </h1>
+
+            <p>
+                Explore our delicious collection of freshly prepared
+                dishes and order your favourites.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MENU CONTROLS ================= -->
+
+    <section class="menu-section">
+
+        <div class="menu-top">
+
+            <div>
+                <span class="section-label">
+                    EXPLORE
+                </span>
+
+                <h2>
+                    Our Menu
+                </h2>
+            </div>
+
+            <div class="search-box">
+
+                <span>🔎</span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search food..."
+                    oninput="filterMenu()"
+                >
+
+            </div>
+
+        </div>
+
+
+        <!-- CATEGORY FILTERS -->
+
+        <div class="categories">
+
+            <button
+                class="category-btn active"
+                onclick="selectCategory('All', this)"
+            >
+                🍽️ All
+            </button>
+
+            <button
+                class="category-btn"
+                onclick="selectCategory('Pizza', this)"
+            >
+                🍕 Pizza
+            </button>
+
+            <button
+                class="category-btn"
+                onclick="selectCategory('Burger', this)"
+            >
+                🍔 Burgers
+            </button>
+
+            <button
+                class="category-btn"
+                onclick="selectCategory('Starter', this)"
+            >
+                🥗 Starters
+            </button>
+
+            <button
+                class="category-btn"
+                onclick="selectCategory('Main Course', this)"
+            >
+                🍛 Main Course
+            </button>
+
+            <button
+                class="category-btn"
+                onclick="selectCategory('Dessert', this)"
+            >
+                🍰 Desserts
+            </button>
+
+            <button
+                class="category-btn"
+                onclick="selectCategory('Beverage', this)"
+            >
+                🥤 Drinks
+            </button>
+
+        </div>
+
+
+        <!-- ================= FOOD GRID ================= -->
+
+        <div
+            id="menuPageContainer"
+            class="food-grid"
+        >
+
+            <div class="loading-card">
+
+                <div class="loader"></div>
+
+                <p>
+                    Loading delicious food...
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- EMPTY RESULT -->
+
+        <div
+            id="noResults"
+            class="no-results"
+            style="display:none;"
+        >
+
+            <div>
+                🍽️
+            </div>
+
+            <h3>
+                No food found
+            </h3>
+
+            <p>
+                Try another search or category.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CART FLOATING BUTTON ================= -->
+
+    <a href="cart.html" class="floating-cart">
+
+        <span class="cart-icon">
+            🛒
+        </span>
+
+        <span>
+            View Cart
+        </span>
+
+        <strong id="floatingCartCount">
+            0
+        </strong>
+
+    </a>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-brand">
+            🍽️ Restaurant<span>Pro</span>
+        </div>
+
+        <p>
+            Fresh food • Great taste • Happy customers
+        </p>
+
+        <p class="copyright">
+            © 2026 RestaurantPro. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="js/menu.js"></script>
+
+</body>
+</html>
